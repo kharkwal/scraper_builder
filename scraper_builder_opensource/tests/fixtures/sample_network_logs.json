@@ -1,0 +1,95 @@
+{
+  "session_id": "rec-20260418-abc123",
+  "domain": "shop.example.com",
+  "captured_at": "2026-04-18T10:00:00Z",
+  "requests": [
+    {
+      "id": "req-001",
+      "url": "https://shop.example.com/products",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "accept": "text/html,application/xhtml+xml",
+        "accept-language": "en-US,en;q=0.9",
+        "cookie": "session=abc123def456"
+      },
+      "timestamp": 1745056800100,
+      "action_step": 1,
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "no-cache",
+          "x-request-id": "req-001"
+        },
+        "size": 48200
+      }
+    },
+    {
+      "id": "req-002",
+      "url": "https://shop.example.com/api/v1/products?category=electronics&page=1&limit=20",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "accept": "application/json",
+        "x-requested-with": "XMLHttpRequest"
+      },
+      "timestamp": 1745056803100,
+      "action_step": 3,
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": "{\"data\": [{\"id\": 101, \"name\": \"Wireless Headphones Pro\", \"price\": 79.99, \"currency\": \"USD\", \"category\": \"Electronics\", \"rating\": 4.5, \"in_stock\": true, \"url\": \"/products/wireless-headphones-pro\"}, {\"id\": 102, \"name\": \"USB-C Hub 7-in-1\", \"price\": 34.99, \"currency\": \"USD\", \"category\": \"Electronics\", \"rating\": 4.2, \"in_stock\": true, \"url\": \"/products/usb-c-hub-7in1\"}, {\"id\": 103, \"name\": \"Mechanical Keyboard RGB\", \"price\": 129.99, \"currency\": \"USD\", \"category\": \"Electronics\", \"rating\": 4.8, \"in_stock\": false, \"url\": \"/products/mechanical-keyboard-rgb\"}], \"pagination\": {\"page\": 1, \"limit\": 20, \"total\": 57, \"total_pages\": 3, \"next_page\": \"/api/v1/products?category=electronics&page=2&limit=20\"}}",
+        "size": 2400
+      }
+    },
+    {
+      "id": "req-003",
+      "url": "https://shop.example.com/api/v1/products?category=electronics&page=2&limit=20",
+      "method": "GET",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "accept": "application/json"
+      },
+      "timestamp": 1745056807100,
+      "action_step": 6,
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": "{\"data\": [{\"id\": 104, \"name\": \"Portable SSD 1TB\", \"price\": 89.99, \"currency\": \"USD\", \"category\": \"Electronics\", \"rating\": 4.6, \"in_stock\": true, \"url\": \"/products/portable-ssd-1tb\"}], \"pagination\": {\"page\": 2, \"limit\": 20, \"total\": 57, \"total_pages\": 3, \"next_page\": \"/api/v1/products?category=electronics&page=3&limit=20\"}}",
+        "size": 1100
+      }
+    },
+    {
+      "id": "req-004",
+      "url": "https://shop.example.com/static/css/main.css",
+      "method": "GET",
+      "headers": {},
+      "timestamp": 1745056800200,
+      "action_step": 1,
+      "response": {
+        "status": 200,
+        "headers": { "content-type": "text/css" },
+        "body": "body { margin: 0; font-family: sans-serif; }",
+        "size": 15000
+      }
+    },
+    {
+      "id": "req-005",
+      "url": "https://cdn.example.com/analytics.js",
+      "method": "GET",
+      "headers": {},
+      "timestamp": 1745056800300,
+      "action_step": 1,
+      "response": {
+        "status": 200,
+        "headers": { "content-type": "application/javascript" },
+        "size": 32000
+      }
+    }
+  ]
+}

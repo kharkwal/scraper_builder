@@ -1,0 +1,71 @@
+{
+  "session_id": "rec-20260418-abc123",
+  "url": "https://shop.example.com/products",
+  "started_at": "2026-04-18T10:00:00Z",
+  "ended_at": "2026-04-18T10:02:30Z",
+  "actions": [
+    {
+      "step": 1,
+      "type": "navigate",
+      "url": "https://shop.example.com/products",
+      "timestamp": 1745056800000,
+      "screenshot": "screenshots/step_001.png"
+    },
+    {
+      "step": 2,
+      "type": "wait",
+      "duration_ms": 1500,
+      "timestamp": 1745056801500
+    },
+    {
+      "step": 3,
+      "type": "click",
+      "selector": "#category-filter",
+      "xpath": "//select[@id='category-filter']",
+      "text": "Electronics",
+      "coordinates": {"x": 250, "y": 120},
+      "timestamp": 1745056803000,
+      "screenshot": "screenshots/step_003.png"
+    },
+    {
+      "step": 4,
+      "type": "wait",
+      "duration_ms": 800,
+      "timestamp": 1745056803800
+    },
+    {
+      "step": 5,
+      "type": "scroll",
+      "direction": "down",
+      "amount": 600,
+      "x": 0,
+      "y": 600,
+      "timestamp": 1745056805000
+    },
+    {
+      "step": 6,
+      "type": "click",
+      "selector": "button.load-more",
+      "xpath": "//button[contains(@class, 'load-more')]",
+      "text": "Load More",
+      "coordinates": {"x": 400, "y": 750},
+      "timestamp": 1745056807000,
+      "screenshot": "screenshots/step_006.png"
+    },
+    {
+      "step": 7,
+      "type": "wait",
+      "duration_ms": 1200,
+      "timestamp": 1745056808200
+    },
+    {
+      "step": 8,
+      "type": "scroll",
+      "direction": "down",
+      "amount": 600,
+      "x": 0,
+      "y": 1200,
+      "timestamp": 1745056810000
+    }
+  ]
+}

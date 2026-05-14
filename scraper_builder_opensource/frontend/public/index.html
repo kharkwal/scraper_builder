@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Scraper Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="header__title">Web Scraper Builder</h1>
+    <p class="header__subtitle">AI-powered scraper generation from browser recordings</p>
+  </header>
+
+  <main class="main">
+    <!-- ================================================== -->
+    <!-- RECORD SECTION                                     -->
+    <!-- ================================================== -->
+    <section class="card" id="record-section">
+      <h2 class="card__title">1. Record</h2>
+      <div class="record-controls">
+        <input
+          type="text"
+          id="url-input"
+          class="input"
+          placeholder="https://example.com"
+          aria-label="Target URL"
+        />
+        <input
+          type="text"
+          id="project-input"
+          class="input"
+          placeholder="Project name"
+          aria-label="Project name"
+        />
+        <button id="btn-record" class="btn btn--primary">Record</button>
+        <button id="btn-stop" class="btn btn--danger" disabled>Stop</button>
+      </div>
+      <div id="record-status" class="status-badge hidden"></div>
+
+      <!-- Action log -->
+      <div class="panel" id="action-log-panel">
+        <h3 class="panel__title">Action Log</h3>
+        <ul id="action-log" class="log-list"></ul>
+      </div>
+
+      <!-- Network requests -->
+      <div class="panel" id="network-panel">
+        <h3 class="panel__title">Network Requests</h3>
+        <ul id="network-log" class="log-list"></ul>
+      </div>
+
+      <!-- Screenshots -->
+      <div class="panel" id="screenshots-panel">
+        <h3 class="panel__title">Screenshots</h3>
+        <div id="screenshots-gallery" class="gallery"></div>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- REVIEW SECTION                                     -->
+    <!-- ================================================== -->
+    <section class="card" id="review-section">
+      <h2 class="card__title">2. Review</h2>
+      <p class="card__desc">Review recorded actions before generating a scraper.</p>
+      <div id="review-summary" class="review-summary"></div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- GENERATE SECTION                                   -->
+    <!-- ================================================== -->
+    <section class="card" id="generate-section">
+      <h2 class="card__title">3. Generate</h2>
+      <div class="generate-controls">
+        <label class="checkbox-label">
+          <input type="checkbox" id="skip-testing" />
+          Skip automated testing
+        </label>
+        <button id="btn-generate" class="btn btn--primary" disabled>
+          Generate Scraper
+        </button>
+      </div>
+      <div id="progress-container" class="progress-container hidden">
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-bar__fill" style="..."></div>
+        </div>
+        <p id="progress-message" class="progress-message"></p>
+      </div>
+      <div id="generated-code" class="code-block hidden">
+        <h3 class="panel__title">Generated Script</h3>
+        <pre><code id="code-output"></code></pre>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- TEST SECTION                                       -->
+    <!-- ================================================== -->
+    <section class="card" id="test-section">
+      <h2 class="card__title">4. Test</h2>
+      <button id="btn-test" class="btn btn--primary" disabled>
+        Run Test
+      </button>
+      <div id="test-results" class="panel hidden">
+        <h3 class="panel__title">Test Results</h3>
+        <div id="test-output"></div>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- PROJECTS SECTION                                   -->
+    <!-- ================================================== -->
+    <section class="card" id="projects-section">
+      <h2 class="card__title">Projects</h2>
+      <button id="btn-refresh-projects" class="btn btn--secondary">Refresh</button>
+      <ul id="projects-list" class="projects-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Web Scraper Builder — Open Source</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Example Shop</title>
+</head>
+<body>
+    <header>
+        <h1>Example Shop</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/products">Products</a>
+            <a href="/about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our Products</h2>
+        <p>Showing 5 of 57 products</p>
+
+        <table id="product-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Rating</th>
+                    <th>Availability</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="product-row" data-product-id="101">
+                    <td class="product-name">Wireless Headphones Pro</td>
+                    <td class="product-price">$79.99</td>
+                    <td class="product-desc">Premium wireless headphones with noise cancellation and 30-hour battery</td>
+                    <td class="product-rating">4.5</td>
+                    <td class="product-stock in-stock">In Stock</td>
+                </tr>
+                <tr class="product-row" data-product-id="102">
+                    <td class="product-name">USB-C Hub 7-in-1</td>
+                    <td class="product-price">$34.99</td>
+                    <td class="product-desc">Compact hub with HDMI, USB-A, SD card reader, and ethernet port.</td>
+                    <td class="product-rating">4.2</td>
+                    <td class="product-stock in-stock">In Stock</td>
+                </tr>
+                <tr class="product-row" data-product-id="103">
+                    <td class="product-name">Mechanical Keyboard RGB</td>
+                    <td class="product-price">$129.99</td>
+                    <td class="product-desc">Full-size mechanical keyboard with Cherry MX switches and per-key RGB li</td>
+                    <td class="product-rating">4.8</td>
+                    <td class="product-stock out-of-stock">Out of Stock</td>
+                </tr>
+                <tr class="product-row" data-product-id="104">
+                    <td class="product-name">Portable SSD 1TB</td>
+                    <td class="product-price">$89.99</td>
+                    <td class="product-desc">Ultra-fast portable solid state drive with USB 3.2 Gen 2 interface.</td>
+                    <td class="product-rating">4.6</td>
+                    <td class="product-stock in-stock">In Stock</td>
+                </tr>
+                <tr class="product-row" data-product-id="105">
+                    <td class="product-name">Webcam 4K Ultra HD</td>
+                    <td class="product-price">$59.99</td>
+                    <td class="product-desc">4K webcam with auto-focus, built-in microphone, and privacy shutter.</td>
+                    <td class="product-rating">4.3</td>
+                    <td class="product-stock in-stock">In Stock</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="pagination">
+            <a href="/products?page=1" class="page-link active">1</a>
+            <a href="/products?page=2" class="page-link">2</a>
+            <a href="/products?page=3" class="page-link">3</a>
+            <a href="/products?page=2" class="page-link next" rel="next">Next »</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Example Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>
